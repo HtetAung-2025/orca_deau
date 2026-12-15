@@ -1,0 +1,3 @@
+"use client";
+import { useState } from "react";
+export default function Admin(){const [saved,setSaved]=useState(false);return <main className="hero"><div className="eyebrow">DEAU / 管理画面</div><h1>作り手を<br/><em>追加する。</em></h1><form className="admin-form" onSubmit={e=>{e.preventDefault();setSaved(true)}}>{[["名前","名前"],["ブース番号","ブース番号"],["花の名前","花の名前"],["花の意味","花の意味"],["質問文","質問文"],["画像URL","画像URL"]].map(([x,p])=><label key={x}>{x}<input required placeholder={p}/></label>)}<button className="button coral">{saved?"ローカルに保存しました ✓":"作り手を追加 →"}</button></form><p className="lede">認証情報を設定すると、このフォームをSupabaseの登録エンドポイントに接続できます。</p></main>}

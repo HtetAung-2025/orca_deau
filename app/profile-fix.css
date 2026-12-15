@@ -1,0 +1,2 @@
+.profile-flower{background:#fff url('/assets/profile-flower-reference.png') center/contain no-repeat}.profile-flower .flower{display:none}.profile-flower .flower:before,.profile-flower .flower:after{content:"";position:absolute;width:112px;height:112px;background:inherit;border-radius:100% 0;opacity:.96}.profile-flower .flower:before{top:49px;left:-43px;transform:rotate(-45deg)}.profile-flower .flower:after{top:49px;right:-43px;transform:rotate(45deg)}
+.profile-copy h2{display:none}
